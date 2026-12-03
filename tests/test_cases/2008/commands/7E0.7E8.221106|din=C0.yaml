@@ -1,5 +1,5 @@
-command_id: DB33.221106|din=C0,dout=81
+command_id: 7E0.7E8.221106|din=C0
 test_cases:
 - expected_values:
-    NI_IAT: 25
+    G37_IAT_1106: 25
   response: 7E8046211064B

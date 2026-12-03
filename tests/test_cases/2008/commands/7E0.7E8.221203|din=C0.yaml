@@ -1,5 +1,5 @@
-command_id: DB33.221203|din=C0,dout=81
+command_id: 7E0.7E8.221203|din=C0
 test_cases:
 - expected_values:
-    NI_MIL_DIST: 0
+    G37_MIL_DIST: 0
   response: '7E8056212030000'

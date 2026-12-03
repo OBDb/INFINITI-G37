@@ -1,5 +1,5 @@
-command_id: DB33.221102|din=C0,dout=81
+command_id: 7E0.7E8.221102|din=C0
 test_cases:
 - expected_values:
-    NI_VSS: 0
+    G37_7E0_1102_RAW: 0
   response: '7E80462110200'
