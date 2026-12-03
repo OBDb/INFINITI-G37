@@ -1,17 +1,17 @@
-command_id: DB33.221117|din=C0,dout=81
+command_id: 7E0.7E8.221117|din=C0
 test_cases:
 - expected_values:
-    NI_LOAD: 20.78431
+    G37_LOAD_1117: 20.78431
   response: '7E80462111735'
 - expected_values:
-    NI_LOAD: 21.17647
+    G37_LOAD_1117: 21.17647
   response: '7E80462111736'
 - expected_values:
-    NI_LOAD: 22.35294
+    G37_LOAD_1117: 22.35294
   response: '7E80462111739'
 - expected_values:
-    NI_LOAD: 22.7451
+    G37_LOAD_1117: 22.7451
   response: 7E8046211173A
 - expected_values:
-    NI_LOAD: 23.13725
+    G37_LOAD_1117: 23.13725
   response: 7E8046211173B

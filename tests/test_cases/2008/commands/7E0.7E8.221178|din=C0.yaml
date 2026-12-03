@@ -1,5 +1,5 @@
-command_id: DB33.221178|din=C0,dout=81
+command_id: 7E0.7E8.221178|din=C0
 test_cases:
 - expected_values:
-    NI_FAN_DUTY: 40
+    G37_FAN_DUTY: 40
   response: '7E80462117828'

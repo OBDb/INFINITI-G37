@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221110|din=C0,dout=81
+test_cases:
+- expected_values:
+    G37_EVAP_PURGE_DUTY: 31
+  response: 7E8046211103E
